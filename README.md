@@ -16,3 +16,4 @@ Hi
 [![](https://komarev.com/ghpvc/?username=zomop&icon=0&color=0)](https://visitcount.itsvg.in)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+[![GitHub Commits Badge](https://ghcommits.com/api/badge/zomop.svg)](https://ghcommits.com/u/zomop)
