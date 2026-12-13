@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/zomop/ncly/main/posters/ncly_poster.png" alt="NCLY — numerical computing in Rust" width="100%">
+  <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1600&q=60" alt="Numerical systems, networks and computing" width="100%">
 </p>
 
 # Andreww
@@ -20,19 +20,19 @@
 <table>
   <tr>
     <td align="center" width="25%">
-      <img src="https://img.shields.io/badge/-Software_Engineering-0f172a?style=for-the-badge" alt="Software Engineering"><br>
-      <sub>Systems · Backend · Products</sub>
+      <a href="#repositories"><img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=600&q=60" alt="Software Engineering" width="100%"></a><br>
+      <b>Software Engineering</b><br><sub>Systems · Backend · Products</sub>
     </td>
     <td align="center" width="25%">
-      <img src="https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&w=400&h=200&q=60" alt="Aviation and defense technology systems" width="100%"><br>
-      <b>Systems Development — Aviation &amp; Defense Technology</b>
+      <a href="#repositories"><img src="https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&w=600&q=60" alt="Aviation and defense technology systems" width="100%"></a><br>
+      <b>Systems Development — Aviation &amp; Defense Technology</b><br>
     </td>
     <td align="center" width="25%">
-      <img src="https://img.shields.io/badge/-Linux_Audio%2C_ALSA_%26_Sound_Systems-0f172a?style=for-the-badge" alt="Linux Audio, ALSA and Sound Systems"><br>
-      <sub>Low-level audio · Separate repositories</sub>
+      <a href="#repositories"><img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=60" alt="Linux Audio, ALSA and sound systems" width="100%"></a><br>
+      <b>Linux Audio, ALSA &amp; Sound Systems</b><br><sub>Low-level audio · Separate repositories</sub>
     </td>
     <td align="center" width="25%">
-      <img src="https://raw.githubusercontent.com/zomop/PiProject/main/assets/pi-random-walk.svg" alt="Numerical computing visualization from PiProject" width="100%"><br>
+      <a href="#repositories"><img src="https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=600&q=60" alt="Numerical Computing" width="100%"></a><br>
       <b>Numerical Computing</b><br><sub>Tensors · Autodiff · Solvers · π</sub>
     </td>
   </tr>
@@ -45,7 +45,7 @@
 <table>
   <tr>
     <td width="200">
-      <a href="https://github.com/zomop/ncly"><img src="https://raw.githubusercontent.com/zomop/ncly/main/posters/aerodynamics_poster.png" alt="NCLY aerodynamics poster" width="200"></a>
+      <a href="https://github.com/zomop/ncly"><img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=500&h=320&q=60" alt="NCLY numerical computing in Rust" width="200"></a>
     </td>
     <td>
       <b><a href="https://github.com/zomop/ncly">NCLY</a></b> — Numerical computing library for Rust<br>
@@ -55,7 +55,7 @@
   </tr>
   <tr>
     <td width="200">
-      <a href="https://github.com/zomop/PiProject"><img src="https://raw.githubusercontent.com/zomop/PiProject/main/assets/pi-random-walk.svg" alt="PiProject random walk visualization" width="200"></a>
+      <a href="https://github.com/zomop/PiProject"><img src="https://images.unsplash.com/photo-1635070041078-e363dbe005cb?auto=format&fit=crop&w=500&h=320&q=60" alt="PiProject high-precision pi computation" width="200"></a>
     </td>
     <td>
       <b><a href="https://github.com/zomop/PiProject">PiProject</a></b> — High-precision π computation &amp; independent verification<br>
@@ -92,4 +92,4 @@
   <img src="https://img.shields.io/badge/Jakarta,_Indonesia-0f172a?style=flat-square" alt="Jakarta, Indonesia">
 </p>
 
-<sub>Linux audio / ALSA work is maintained in separate repositories outside this GitHub account.</sub>
+<sub>Photography via <a href="https://unsplash.com">Unsplash</a> · Linux audio / ALSA work is maintained in separate repositories outside this GitHub account.</sub>
