@@ -1,108 +1,128 @@
 <p align="center">
-  <img src=".github/assets/profile-header.svg" alt="Andreww — Software Engineering and Systems Development" width="100%">
+  <img src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1600&q=60" alt="Aviation" width="100%">
 </p>
 
 # Andreww
 
-**Founder, DevBig Studio** · Software Engineering & Systems Development · Jakarta, Indonesia
+<p align="center">
+  <b>Founder, DevBig Studio</b> · Software Engineering &amp; Systems Development · Jakarta, Indonesia
+</p>
 
-[Email](mailto:alyandra5b@gmail.com) · [GitHub repositories](https://github.com/zomop?tab=repositories)
+<p align="center">
+  <a href="#focus-areas"><img src="https://img.shields.io/badge/Focus_Areas-0f172a?style=flat-square" alt="Focus Areas"></a>
+  <a href="#repositories"><img src="https://img.shields.io/badge/Repositories-1e3a5f?style=flat-square" alt="Repositories"></a>
+  <a href="#stack"><img src="https://img.shields.io/badge/Stack-334155?style=flat-square" alt="Stack"></a>
+  <a href="#contact"><img src="https://img.shields.io/badge/Contact-b45309?style=flat-square" alt="Contact"></a>
+</p>
 
----
+## Focus Areas
 
-## Professional Overview
+<table>
+  <tr>
+    <td align="center" width="25%">
+      <a href="#repositories"><img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=600&q=60" alt="Software Engineering" width="100%"></a><br>
+      <b>Software Engineering</b><br><sub>Systems · Backend · Products</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="#repositories"><img src="https://images.unsplash.com/photo-1473968512647-3e447244af8f?auto=format&fit=crop&w=600&q=60" alt="Aviation and defense technology" width="100%"></a><br>
+      <b>Aviation &amp; Defense Technology</b><br><sub>Systems Development</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="#repositories"><img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=60" alt="Linux audio and sound systems" width="100%"></a><br>
+      <b>Linux Audio, ALSA &amp; Sound Systems</b><br><sub>Low-level audio · Separate repositories</sub>
+    </td>
+    <td align="center" width="25%">
+      <a href="#repositories"><img src="https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=600&q=60" alt="Numerical Computing" width="100%"></a><br>
+      <b>Numerical Computing</b><br><sub>Tensors · Autodiff · Solvers</sub>
+    </td>
+  </tr>
+</table>
 
-I work in software engineering and systems development, with a technical focus on numerical computing, backend and infrastructure engineering, and Linux audio and sound systems. My current work centers on numerical software in Rust and Python, server-side systems with verifiable behaviour, and infrastructure that is observable and reproducible.
+## Repositories
 
-The projects below are linked to their source repositories. Descriptions reflect what is implemented in those repositories; project documentation is cited where a claim needs verification.
+<sub>Selected public work · click a card to open the source repository</sub>
 
-## Areas of Expertise
+<table>
+  <tr>
+    <td width="180">
+      <a href="https://github.com/zomop/ncly"><img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=400&h=260&q=60" alt="NCLY numerical computing" width="180"></a>
+    </td>
+    <td>
+      <b><a href="https://github.com/zomop/ncly">NCLY</a></b> — Numerical computing library for Rust<br>
+      <sub>Tensors · Automatic differentiation · Dense &amp; sparse linear algebra · Python bindings</sub><br>
+      <sub><b>Rust</b> · MIT · Active · <a href="https://github.com/zomop/ncly/blob/main/docs/architecture.md">Architecture docs</a> · <a href="https://github.com/zomop/ncly">Repository →</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="180">
+      <a href="https://github.com/zomop/PiProject"><img src="https://raw.githubusercontent.com/zomop/PiProject/main/assets/pi-random-walk.svg" alt="PiProject random walk visualization" width="180"></a>
+    </td>
+    <td>
+      <b><a href="https://github.com/zomop/PiProject">PiProject</a></b> — High-precision π computation &amp; independent verification<br>
+      <sub>Chudnovsky · Binary splitting · BBP spot checks</sub><br>
+      <sub><b>Python</b> · GMPY2 · Active · <a href="https://github.com/zomop/PiProject">Repository →</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="180">
+      <a href="https://github.com/zomop/Burial"><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=400&h=260&q=60" alt="BURIAL event detection systems" width="180"></a>
+    </td>
+    <td>
+      <b><a href="https://github.com/zomop/Burial">BURIAL</a></b> — Emergency-event detection &amp; alerting<br>
+      <sub>USGS feed → validation → SQLite dedup → Discord alerts</sub><br>
+      <sub><b>Python</b> · Docker · v0.1 · <a href="https://github.com/zomop/Burial">Repository →</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="180">
+      <a href="https://github.com/zomop/Zomai"><img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?auto=format&fit=crop&w=400&h=260&q=60" alt="Zomai Discord bot service" width="180"></a>
+    </td>
+    <td>
+      <b><a href="https://github.com/zomop/Zomai">Zomai</a></b> — Discord bot service<br>
+      <sub>Economy &amp; games · Moderation · GitHub notifications · Admin panel</sub><br>
+      <sub><b>Node.js</b> · discord.js · MIT · <a href="https://github.com/zomop/Zomai">Repository →</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="180">
+      <a href="https://github.com/zomop/blackout-backend"><img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=400&h=260&q=60" alt="BLACKOUT backend systems" width="180"></a>
+    </td>
+    <td>
+      <b><a href="https://github.com/zomop/blackout-backend">BLACKOUT</a></b> — Authentication &amp; dungeon game API<br>
+      <sub>JWT auth · Health endpoints · Explicit CORS policy</sub><br>
+      <sub><b>TypeScript</b> · Express · Prisma · <a href="https://github.com/zomop/blackout-backend">Repository →</a></sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="180">
+      <a href="https://github.com/zomop/LUMA"><img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=400&h=260&q=60" alt="LUMA mobile application" width="180"></a>
+    </td>
+    <td>
+      <b><a href="https://github.com/zomop/LUMA">LUMA</a></b> — Social network MVP + offline LiDAR scanner simulation<br>
+      <sub>REST API · Android app shell · Canvas point-cloud rendering</sub><br>
+      <sub><b>TypeScript</b> · Kotlin · PostgreSQL · <a href="https://github.com/zomop/LUMA">Repository →</a></sub>
+    </td>
+  </tr>
+</table>
 
-| Area | Scope |
-| :--- | :--- |
-| Software Engineering | System design, implementation, testing, CI, documentation |
-| Systems Development — Aviation & Defense Technology | Engineering focus area for systems development |
-| Linux Audio, ALSA & Sound Systems | Technical focus area for low-level systems work |
-| Numerical Computing | Tensors, automatic differentiation, dense and sparse linear algebra, high-precision arithmetic |
-| Backend & Infrastructure Engineering | HTTP APIs, authentication, scheduled services, containers, health and observability |
+## Stack
 
-This section describes areas of technical focus. It is not a list of employers, certifications, or delivered contracts.
+<p>
+  <a href="https://github.com/zomop/ncly"><img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust — NCLY"></a>
+  <a href="https://github.com/zomop/PiProject"><img src="https://img.shields.io/badge/Python-3670A0?style=flat-square&logo=python&logoColor=ffdd54" alt="Python — PiProject"></a>
+  <a href="https://github.com/zomop/blackout-backend"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript — BLACKOUT"></a>
+  <a href="https://github.com/zomop/Zomai"><img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js — Zomai"></a>
+  <a href="https://github.com/zomop/LUMA"><img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin — LUMA"></a>
+  <a href="https://github.com/zomop/Burial"><img src="https://img.shields.io/badge/Docker-0db7ed?style=flat-square&logo=docker&logoColor=white" alt="Docker — BURIAL"></a>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
+</p>
 
-## Selected Engineering Projects
+## Contact
 
-### [NCLY](https://github.com/zomop/ncly) — Numerical computing library for Rust
+<p>
+  <a href="mailto:alyandra5b@gmail.com"><img src="https://img.shields.io/badge/Email-alyandra5b@gmail.com-b45309?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://github.com/zomop?tab=repositories"><img src="https://img.shields.io/badge/GitHub-@zomop-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub repositories"></a>
+  <img src="https://img.shields.io/badge/Jakarta,_Indonesia-0f172a?style=flat-square" alt="Jakarta, Indonesia">
+</p>
 
-A numerical computing library providing N-dimensional strided tensors, forward- and reverse-mode automatic differentiation, dense linear algebra, and sparse solvers, with Python bindings.
-
-- **Technologies:** Rust (10-crate Cargo workspace: `core`, `tensor`, `autodiff`, `linalg`, `sparse`, `simd`, `graph`, `compiler`, `python`, `ncly`), Python bindings
-- **Status:** Active development — see the [architecture documentation](https://github.com/zomop/ncly/blob/main/docs/architecture.md)
-- **License:** MIT
-- **Repository:** <https://github.com/zomop/ncly>
-
-### [PiProject](https://github.com/zomop/PiProject) — High-precision π computation and verification
-
-Computes π to a configurable number of digits using the Chudnovsky algorithm with binary splitting on GMPY2 arbitrary-precision arithmetic. Results are checked with an independent verification engine, including BBP hexadecimal spot checks, rather than being trusted from the computation path alone.
-
-- **Technologies:** Python, GMPY2, Chudnovsky algorithm, binary splitting, BBP verification
-- **Status:** Active — automated test suite and CI in repository
-- **Repository:** <https://github.com/zomop/PiProject>
-
-### [Zomai](https://github.com/zomop/Zomai) — Discord bot service
-
-A multifunctional Discord bot providing economy and games, image profile cards, moderation, GitHub notifications, and an admin panel through chat commands. Runtime is split between a long-running gateway process coordinated through GitHub Actions and a serverless interactions endpoint; state is stored as AES-256-GCM encrypted JSON.
-
-- **Technologies:** Node.js, discord.js v14, Vercel, GitHub Actions
-- **Status:** Deployed service — see repository documentation for the current operational model
-- **License:** MIT
-- **Repository:** <https://github.com/zomop/Zomai>
-
-### [BURIAL](https://github.com/zomop/Burial) — Emergency-event detection and alerting
-
-Polls the public USGS earthquake GeoJSON feed, validates and normalizes events, deduplicates them atomically in SQLite, evaluates configurable magnitude alerts, and records Discord webhook delivery outcomes. Runs as a non-root Docker container; it is an information and alerting system, not a prediction or emergency-response system.
-
-- **Technologies:** Python, SQLite, Docker
-- **Status:** Stable, v0.1 — default branch `development`
-- **Repository:** <https://github.com/zomop/Burial>
-
-### [BLACKOUT](https://github.com/zomop/blackout-backend) — Authentication and game API
-
-Express and Prisma backend providing authentication (JWT), health endpoints, and a dungeon game API, with an explicit CORS policy and required secrets managed through environment variables.
-
-- **Technologies:** TypeScript, Express, Prisma, JWT
-- **Status:** In development — backend and [frontend](https://github.com/zomop/blackout-frontend) in separate repositories
-- **Repository:** <https://github.com/zomop/blackout-backend>
-
-### [LUMA](https://github.com/zomop/LUMA) — Social network MVP with scanner simulation
-
-A technology-oriented social network MVP with an offline Mini LiDAR simulator and an extensible Bluetooth time-of-flight protocol seam: TypeScript REST API with Prisma and PostgreSQL, plus a Kotlin/Jetpack Compose Android app shell with Canvas point-cloud rendering.
-
-- **Technologies:** TypeScript, Prisma, PostgreSQL, Kotlin, Jetpack Compose
-- **Status:** MVP — limitations documented in the repository
-- **Repository:** <https://github.com/zomop/LUMA>
-
-## Technical Stack
-
-**Languages:** Rust, TypeScript, JavaScript, Python, Kotlin
-
-**Backend & data:** Node.js, Express, Prisma, SQLite, PostgreSQL, JWT
-
-**Infrastructure & tooling:** Docker, GitHub Actions, Vercel, Linux, Git
-
-Stack entries above are limited to technologies used in the repositories linked in this profile.
-
-## Open-Source Contributions
-
-Public work is published under <https://github.com/zomop>. Forks and third-party repositories are not presented here as authored work, and contributions to external projects are not claimed in this profile.
-
-## Engineering Work
-
-Professional work at **DevBig Studio** is not documented through public repositories on this account. No employment history, certifications, or client metrics are stated in this profile; project status and capabilities should be assessed from the linked repositories.
-
-## Contact & Professional Links
-
-- **Email:** [alyandra5b@gmail.com](mailto:alyandra5b@gmail.com)
-- **GitHub:** [@zomop](https://github.com/zomop)
-- **All repositories:** <https://github.com/zomop?tab=repositories>
-- **Location:** Jakarta, Indonesia (UTC+7)
-
-*Profile maintained as a factual engineering reference. Claims are limited to what can be verified in the linked repositories.*
+<sub>Photography via <a href="https://unsplash.com">Unsplash</a> · Linux audio / ALSA work is maintained in separate repositories outside this GitHub account.</sub>
