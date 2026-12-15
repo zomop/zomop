@@ -29,7 +29,7 @@
     </td>
     <td align="center" width="25%">
       <a href="#repositories"><img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=60" alt="Linux Audio, ALSA and sound systems" width="100%"></a><br>
-      <b>Linux Audio, ALSA &amp; Sound Systems</b><br><sub>Low-level audio · Separate repositories</sub>
+      <b>Linux Audio, ALSA &amp; Sound Systems</b><br><sub>Low-level audio</sub>
     </td>
     <td align="center" width="25%">
       <a href="#repositories"><img src="https://images.unsplash.com/photo-1509228468518-180dd4864904?auto=format&fit=crop&w=600&q=60" alt="Numerical Computing" width="100%"></a><br>
